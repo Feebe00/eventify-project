@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard - Eventify</title>
+
+<link rel="stylesheet" href="css/admin.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Eventify</h2>
+
+<ul>
+
+<li><a href="#"><i class="fa-solid fa-chart-line"></i> Dashboard</a></li>
+
+<li><a href="#"><i class="fa-solid fa-calendar-days"></i> Events</a></li>
+
+<li><a href="#"><i class="fa-solid fa-ticket"></i> Bookings</a></li>
+
+<li><a href="#"><i class="fa-solid fa-users"></i> Users</a></li>
+
+<li><a href="#"><i class="fa-solid fa-user-shield"></i> Admin</a></li>
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+
+<li><a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Admin Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-calendar-days"></i>
+
+<h2>150</h2>
+
+<p>Total Events</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-ticket"></i>
+
+<h2>530</h2>
+
+<p>Total Bookings</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-users"></i>
+
+<h2>1,240</h2>
+
+<p>Registered Users</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-indian-rupee-sign"></i>
+
+<h2>₹5,75,000</h2>
+
+<p>Total Revenue</p>
+
+</div>
+
+</div>
+
+<h2>Recent Bookings</h2>
+
+<table>
+
+<tr>
+
+<th>Name</th>
+
+<th>Event</th>
+
+<th>Date</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>Rahul</td>
+
+<td>Music Concert</td>
+
+<td>10 Aug 2026</td>
+
+<td>Confirmed</td>
+
+</tr>
+
+<tr>
+
+<td>Priya</td>
+
+<td>Tech Summit</td>
+
+<td>25 Aug 2026</td>
+
+<td>Confirmed</td>
+
+</tr>
+
+<tr>
+
+<td>Arjun</td>
+
+<td>AI Workshop</td>
+
+<td>5 Sep 2026</td>
+
+<td>Pending</td>
+
+</tr>
+
+<tr>
+
+<td>Meena</td>
+
+<td>Food Festival</td>
+
+<td>18 Sep 2026</td>
+
+<td>Confirmed</td>
+
+</tr>
+
+</table>
+
+<h2>Add New Event</h2>
+
+<form>
+
+<input type="text" placeholder="Event Name" required>
+
+<input type="text" placeholder="Location" required>
+
+<input type="date" required>
+
+<input type="number" placeholder="Ticket Price" required>
+
+<button type="submit">
+
+Add Event
+
+</button>
+
+</form>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

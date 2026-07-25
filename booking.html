@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Event - Eventify</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fa-solid fa-calendar-days"></i>
+
+Eventify
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="events.html">Events</a></li>
+<li><a href="mybookings.html">My Bookings</a></li>
+<li><a href="login.html">Login</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>Book Your Event</h1>
+
+<p>Complete your booking in just a few steps.</p>
+
+</div>
+
+</section>
+
+<section class="booking-form">
+
+<h2>Booking Details</h2>
+
+<form id="bookingForm">
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter Full Name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter Email" required>
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter Phone Number" required>
+
+<label>Select Event</label>
+
+<select required>
+
+<option value="">Choose Event</option>
+
+<option>Music Concert</option>
+
+<option>Tech Summit</option>
+
+<option>Startup Meetup</option>
+
+<option>AI Workshop</option>
+
+<option>Food Festival</option>
+
+<option>Cricket Tournament</option>
+
+</select>
+
+<label>Number of Tickets</label>
+
+<input type="number" min="1" max="10" value="1" required>
+
+<label>Booking Date</label>
+
+<input type="date" required>
+
+<label>Payment Method</label>
+
+<select required>
+
+<option>UPI</option>
+
+<option>Credit Card</option>
+
+<option>Debit Card</option>
+
+<option>Net Banking</option>
+
+<option>Cash On Entry</option>
+
+</select>
+
+<button type="submit" class="book-btn">
+
+Confirm Booking
+
+</button>
+
+</form>
+
+</section>
+
+<section class="booking-info">
+
+<h2>Booking Benefits</h2>
+
+<div class="category-grid">
+
+<div class="category-card">
+
+<i class="fa-solid fa-ticket"></i>
+
+<h3>Instant Confirmation</h3>
+
+<p>Get your ticket immediately.</p>
+
+</div>
+
+<div class="category-card">
+
+<i class="fa-solid fa-shield"></i>
+
+<h3>Secure Payment</h3>
+
+<p>100% Safe Payment Gateway.</p>
+
+</div>
+
+<div class="category-card">
+
+<i class="fa-solid fa-headset"></i>
+
+<h3>24×7 Support</h3>
+
+<p>Customer support anytime.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Eventify</h3>
+
+<p>Book Amazing Events Anytime, Anywhere.</p>
+
+<p>© 2026 Eventify. All Rights Reserved.</p>
+
+</footer>
+
+<script src="js/booking.js"></script>
+
+</body>
+</html>
